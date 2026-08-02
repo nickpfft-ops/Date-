@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Planner - For Us ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💕 Let's Plan Our Date!</h1>
+            <p>Choose a day, time, and what we'll do together</p>
+        </header>
+
+        <div class="content">
+            <!-- Step 1: Date Selection -->
+            <div class="section" id="dateSection">
+                <h2>📅 Pick a Date</h2>
+                <input type="date" id="dateInput" class="date-input">
+            </div>
+
+            <!-- Step 2: Time Selection -->
+            <div class="section" id="timeSection" style="display:none;">
+                <h2>⏰ Pick a Time</h2>
+                <input type="time" id="timeInput" class="time-input">
+            </div>
+
+            <!-- Step 3: Activity Selection -->
+            <div class="section" id="activitySection" style="display:none;">
+                <h2>🎉 What Should We Do?</h2>
+                <div class="activity-grid" id="activityGrid"></div>
+            </div>
+
+            <!-- Step 4: Confirmation -->
+            <div class="section" id="confirmationSection" style="display:none;">
+                <h2>✨ Perfect! Here's Our Plan ✨</h2>
+                <div class="confirmation-box">
+                    <div class="confirmation-item">
+                        <span class="label">Date:</span>
+                        <span class="value" id="confirmDate"></span>
+                    </div>
+                    <div class="confirmation-item">
+                        <span class="label">Time:</span>
+                        <span class="value" id="confirmTime"></span>
+                    </div>
+                    <div class="confirmation-item">
+                        <span class="label">Activity:</span>
+                        <span class="value" id="confirmActivity"></span>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="startOver()">Choose Another Date</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Made with 💙 for you</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
